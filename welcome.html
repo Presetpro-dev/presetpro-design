@@ -135,18 +135,18 @@ aside li a span{color:var(--ink-3);font-size:13px;font-weight:400}
 <input type="hidden" name="order" id="f-order" value="">
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
 <div class="q">
-<h2>About your project</h2>
+<h2>About your business</h2>
 <p class="sub">Everything here goes straight to Tim. Skip anything you don&#39;t have yet.</p>
 <fieldset class="field"><legend>What did you start?</legend>
 <div class="choices row"><label class="choice"><input type="radio" name="plan" value="monthly"> Monthly plan</label>
 <label class="choice"><input type="radio" name="plan" value="custom"> Custom project</label></div></fieldset>
-<div class="field"><label for="f-brand">Product or company name</label><input id="f-brand" name="brand" type="text" autocomplete="organization" required></div>
-<div class="field"><label for="f-links">Website and links <span class="hint">Your app, your site or an app store page</span></label><input id="f-links" name="links" type="text" placeholder="yourapp.com"></div>
+<div class="field"><label for="f-brand">Business name</label><input id="f-brand" name="brand" type="text" autocomplete="organization" required></div>
+<div class="field"><label for="f-links">Your website <span class="hint">And any other links, like your Google listing or social pages</span></label><input id="f-links" name="links" type="text" placeholder="yourbusiness.com"></div>
 <fieldset class="field"><legend>Who should be on the board? <span class="hint">Up to two people</span></legend>
-<div class="two"><input aria-label="First email" name="email" type="email" autocomplete="email" placeholder="you@yourbrand.com" required><input aria-label="Second email" name="email2" type="email" placeholder="teammate@yourbrand.com"></div></fieldset>
-<div class="field"><label for="f-folder">Files <span class="hint">A link to designs, docs or your logo. You can also add files on your board.</span></label><input id="f-folder" name="folder" type="text" inputmode="url" placeholder="Google Drive, Dropbox or WeTransfer link"></div>
-<div class="field"><label for="f-words">Who uses it, and for what?</label><input id="f-words" name="users" type="text" placeholder="Our studio clients. They book a session and pay a deposit."></div>
-<div class="field"><label for="f-likes">Design you like, and why <span class="hint">Links to apps or sites you admire</span></label><textarea id="f-likes" name="likes"></textarea></div>
+<div class="two"><input aria-label="First email" name="email" type="email" autocomplete="email" placeholder="you@yourbusiness.com" required><input aria-label="Second email" name="email2" type="email" placeholder="teammate@yourbusiness.com"></div></fieldset>
+<div class="field"><label for="f-folder">Files <span class="hint">A link to your logo, photos or documents. You can also add files on your board.</span></label><input id="f-folder" name="folder" type="text" inputmode="url" placeholder="Google Drive, Dropbox or WeTransfer link"></div>
+<div class="field"><label for="f-words">Who are your customers, and what do they need?</label><input id="f-words" name="users" type="text" placeholder="Our studio clients. They book a session and pay a deposit."></div>
+<div class="field"><label for="f-likes">Design you like, and why <span class="hint">Links to websites you admire</span></label><textarea id="f-likes" name="likes"></textarea></div>
 <div class="field"><label for="f-first">What should we start with? <span class="hint">What you need first, and any deadline</span></label><textarea id="f-first" name="first" placeholder="Let clients pay the deposit when they book, and show us the week on one dashboard."></textarea></div>
 <fieldset class="field"><legend>Want a 30 minute kickoff call?</legend>
 <div class="choices"><label class="choice"><input type="radio" name="kickoff" value="yes" checked> Yes, let&#39;s talk it through</label>
@@ -206,7 +206,7 @@ aside li a span{color:var(--ink-3);font-size:13px;font-weight:400}
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const need = [...form.querySelectorAll('[required]')].find(el => !el.value.trim() || (el.type === 'email' && !el.checkValidity()));
-    if (need) { need.focus(); toast(need.type === 'email' ? 'Add an email for your board invite.' : 'Add your product or company name.'); return; }
+    if (need) { need.focus(); toast(need.type === 'email' ? 'Add an email for your board invite.' : 'Add your business name.'); return; }
     setSubject();
     if (!SITE.intake) { done(); return; }
     btn.disabled = true; btn.textContent = 'Sending...';
