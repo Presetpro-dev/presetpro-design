@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-mode="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -87,7 +87,7 @@ a:hover{text-decoration:underline}
 .terms strong{color:var(--ink);font-weight:600}
 @media (max-width: 860px){ .doc{grid-template-columns:1fr;gap:0} .toc{display:none} }
 </style>
-<script>(function () { var m = 'light'; try { m = localStorage.getItem('us-mode') || 'light'; } catch (e) {} if (m === 'dark') document.documentElement.setAttribute('data-mode', 'dark'); })();</script>
+<script>(function () { try { if (localStorage.getItem('us-mode') === 'light') document.documentElement.removeAttribute('data-mode'); } catch (e) {} })();</script>
 </head>
 <body>
 <header class="nav"><div class="nav-in wrap"><a class="logo" href="./" aria-label="Presetpro Design home"><svg class="pm-mark pm-flat" viewBox="-1.5 0 562 562" aria-hidden="true" focusable="false"><defs><clipPath id="cs-pmf-m-n"><path clip-rule="evenodd" d="M-0.7 281A280.2 280.2 0 1 0 559.7 281A280.2 280.2 0 1 0 -0.7 281ZM151 200H212L241 171Q245 166 251 166H309Q315 166 319 171L348 200H409Q422 200 422 213V358Q422 371 409 371H151Q138 371 138 358V213Q138 200 151 200ZM212.1 281.9A66.1 66.1 0 1 0 344.3 281.9A66.1 66.1 0 1 0 212.1 281.9Z"></path></clipPath></defs><g clip-path="url(#cs-pmf-m-n)"><rect x="-2" y="-2" width="566" height="566" fill="currentColor"></rect><path style="fill:var(--mark-2)" d="M163.53 -10H600V580H360.71Z"></path></g></svg><svg class="pm-mark pm-glossy" viewBox="-1.5 0 562 562" aria-hidden="true" focusable="false"><defs><clipPath id="cs-pmg-m-n"><path clip-rule="evenodd" d="M-0.7 281A280.2 280.2 0 1 0 559.7 281A280.2 280.2 0 1 0 -0.7 281ZM151 200H212L241 171Q245 166 251 166H309Q315 166 319 171L348 200H409Q422 200 422 213V358Q422 371 409 371H151Q138 371 138 358V213Q138 200 151 200ZM212.1 281.9A66.1 66.1 0 1 0 344.3 281.9A66.1 66.1 0 1 0 212.1 281.9Z"></path></clipPath><clipPath id="cs-pmg-l-n"><path d="M-10 -10H163.53L360.71 580H-10Z"></path></clipPath><linearGradient id="cs-pmg-g-n" gradientUnits="userSpaceOnUse" x1="159.49" y1="27.8" x2="399.51" y2="534.2"><stop offset="0" stop-color="#b1b4b9"></stop><stop offset="1" stop-color="#626975"></stop></linearGradient></defs><g clip-path="url(#cs-pmg-m-n)"><rect x="-2" y="-2" width="566" height="566" fill="#14191e"></rect><path d="M163.53 -10H600V580H360.71Z" fill="url(#cs-pmg-g-n)"></path><g clip-path="url(#cs-pmg-l-n)" fill="none" stroke="#575d64" stroke-width="2"><path d="M3.3 281A276.2 276.2 0 1 0 555.7 281A276.2 276.2 0 1 0 3.3 281Z"></path><path d="M215.6 281.9A62.6 62.6 0 1 0 340.8 281.9A62.6 62.6 0 1 0 215.6 281.9Z"></path></g><path d="M-0.7 281A280.2 280.2 0 1 0 559.7 281A280.2 280.2 0 1 0 -0.7 281ZM151 200H212L241 171Q245 166 251 166H309Q315 166 319 171L348 200H409Q422 200 422 213V358Q422 371 409 371H151Q138 371 138 358V213Q138 200 151 200ZM212.1 281.9A66.1 66.1 0 1 0 344.3 281.9A66.1 66.1 0 1 0 212.1 281.9Z" fill="none" stroke="#212a31" stroke-width="5.5"></path></g></svg><span class="word">Presetpro <b>Design</b></span></a><a class="back" href="./">Back to the site</a></div></header>

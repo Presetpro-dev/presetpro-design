@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-mode="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@700&amp;display=swap">
-<script>(function () { try { if (localStorage.getItem('us-mode') === 'dark') document.documentElement.setAttribute('data-mode', 'dark'); } catch (e) {} })();</script>
+<script>(function () { try { if (localStorage.getItem('us-mode') === 'light') document.documentElement.removeAttribute('data-mode'); } catch (e) {} })();</script>
 <style>
 html{background:#fff;-webkit-text-size-adjust:100%}
 html[data-mode="dark"]{background:#0b0b0d}
@@ -341,7 +341,7 @@ body{margin:0}
         <a href="#about">About</a>
       </nav>
       <div class="nav-right">
-        <button type="button" class="mode" aria-label="Switch to dark mode" title="Switch to dark mode" data-do="mode">
+        <button type="button" class="mode" aria-label="Switch to light mode" title="Switch to light mode" data-do="mode">
           <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 119.8 4a6.6 6.6 0 0010.2 10.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg>
           <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.2 12a4.2 4.2 0 11-8.4 0 4.2 4.2 0 018.4 0zM12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M5.5 18.5l1.4-1.4M17.1 6.9l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
         </button>
