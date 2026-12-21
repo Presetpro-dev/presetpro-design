@@ -9,51 +9,52 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 560 560%22 aria-hidden=%22true%22 focusable=%22false%22%3E%3Cpath fill-rule=%22evenodd%22 fill=%22%23121216%22 d=%22M8 280A272 272 0 1 0 552 280A272 272 0 1 0 8 280Z M151 200 H212 L241 171 Q245 166 251 166 H309 Q315 166 319 171 L348 200 H409 Q422 200 422 213 V358 Q422 371 409 371 H151 Q138 371 138 358 V213 Q138 200 151 200 Z M214 283A66 66 0 1 0 346 283A66 66 0 1 0 214 283Z%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600;700;800&family=Funnel+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@700&display=swap">
 <style>
 :root{
-  --ground:#f2f2f4; --paper:#ffffff; --paper-2:#f6f6f8; --ink:#121216; --ink-2:#6b6b74; --ink-3:#9b9ba4;
-  --line:#e2e2e8; --select:#1a6dff; --select-ink:#ffffff; --select-soft:#e7efff; --ok:#17955a;
-  --feature-bg:#121216; --feature-fg:#f5f5f7;
-  --shadow:0 1px 2px rgb(18 18 22 / .05), 0 10px 30px rgb(18 18 22 / .07);
-  --font-display:"Funnel Display", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-body:"Funnel Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono:"Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  --gutter:clamp(16px, 4vw, 40px);
+  /* the home page's own colors (Dec 21, 2026): white with light grey panels, the live dark greys in dark */
+  --ground:#ffffff; --paper:#f5f5f7; --paper-2:#ffffff; --ink:#1d1d1f; --ink-2:#6e6e73; --ink-3:#6e6e73;
+  --line:#d2d2d7; --select:#0b63f0; --select-h:#0954d4; --btn:#0b63f0; --select-ink:#ffffff; --select-soft:#e9f0fe; --ok:#1a7a45;
+  --feature-bg:#0b0b0d; --feature-fg:#f5f5f7; --feature-2:#a2a2ac; --mode:#f5f5f7;
+  --shadow:none;
+  --font-body:-apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display:var(--font-body);
+  --font-mono:var(--font-body);
+  --gutter:clamp(20px, 4.4vw, 64px);
 }
 [data-mode="dark"]{
-  --ground:#0b0b0d; --paper:#17171b; --paper-2:#111114; --ink:#f3f3f6; --ink-2:#a2a2ac; --ink-3:#6e6e78;
-  --line:#2a2a31; --select:#4a8bff; --select-ink:#ffffff; --select-soft:#14233f; --ok:#3ccf7e;
-  --feature-bg:#f3f3f6; --feature-fg:#121216;
+  --ground:#0b0b0d; --paper:#17171b; --paper-2:#222228; --ink:#f3f3f6; --ink-2:#a2a2ac; --ink-3:#a2a2ac;
+  --line:#33333b; --select:#4c9bff; --select-h:#2a78ff; --select-soft:rgb(76 155 255 / .18); --ok:#4cd37b;
+  --feature-bg:#17171b; --mode:#17171b;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{color-scheme:light}
 [data-mode="dark"]{color-scheme:dark}
-body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.55;letter-spacing:-.011em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:var(--select);text-decoration:none}
 a:hover{text-decoration:underline}
 .wrap{max-width:calc(1180px + 2 * var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
 .nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--ground) 80%, transparent);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid color-mix(in srgb, var(--line) 70%, transparent)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:56px}
-.logo{display:inline-flex;align-items:center;gap:9px;color:var(--ink);font:700 17px/1 var(--font-display);letter-spacing:-.01em}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
+.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font:700 17px/1 "Funnel Display", var(--font-body);letter-spacing:-.01em;white-space:nowrap}
 .logo:hover{text-decoration:none}
-.logo .pm-mark{width:24px;height:24px;flex:none}
-.pm-word{display:inline-flex;align-items:baseline;white-space:nowrap}
-.nsel{position:relative;display:inline-block;margin-left:.48em;color:var(--ink-2)}
-.nsel-box{position:absolute;inset:-2px -4px;border:1.5px solid var(--select);pointer-events:none}
-.nsel-box i{position:absolute;width:6px;height:6px;box-sizing:border-box;background:var(--paper);border:1.5px solid var(--select)}
-.nsel-box .tl{left:-4px;top:-4px}.nsel-box .tr{right:-4px;top:-4px}.nsel-box .bl{left:-4px;bottom:-4px}.nsel-box .br{right:-4px;bottom:-4px}
-.back{color:var(--ink-2);font-size:14px;font-weight:500}
-.back:hover{color:var(--ink);text-decoration:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;border:0;font:600 15px/1 var(--font-body);cursor:pointer;text-decoration:none;white-space:nowrap}
+.logo .pm-mark{width:30px;height:30px;flex:none}
+.logo .pm-flat{--mark-2:#14191e;color:#14191e}
+.logo .pm-glossy,[data-mode="dark"] .logo .pm-flat{display:none}
+[data-mode="dark"] .logo .pm-glossy{display:block}
+.logo b{font-weight:inherit;color:var(--ink-2)}
+.back{color:var(--ink);font-size:15px}
+.back:hover{color:var(--select);text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:52px;padding:0 26px;border-radius:12px;border:0;font:600 17px/1 var(--font-body);cursor:pointer;text-decoration:none;white-space:nowrap}
 .btn:hover{text-decoration:none}
-.btn-primary{background:var(--select);color:var(--select-ink)}
-.btn-primary:hover{background:color-mix(in srgb, var(--select) 88%, var(--ink))}
+.btn-primary{background:var(--btn);color:var(--select-ink)}
+.btn-primary:hover{background:var(--select-h)}
+:focus-visible{outline:2px solid var(--select);outline-offset:3px}
 .btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
 .btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink-3)}
-.h1{margin:0;font:600 clamp(2.4rem, 1.4rem + 4vw, 4rem)/1.02 var(--font-display);letter-spacing:-.035em}
-.h1 b{font-weight:600}
-.h1 span{color:var(--ink-3)}
+.h1{margin:0;font:700 clamp(2.4rem, 1.4rem + 4vw, 4rem)/1.02 var(--font-display);letter-spacing:-.038em;text-wrap:balance}
+.h1 b{font-weight:700}
+.h1 span{color:var(--ink-2)}
 .lede{margin:18px 0 0;font-size:clamp(17px, 1.2vw + 12px, 20px);color:var(--ink-2);max-width:46ch}
 .eyebrow{margin:0 0 10px;font:600 12px/1 var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
 .mono{font-family:var(--font-mono)}
@@ -118,7 +119,7 @@ aside li a span{color:var(--ink-3);font-size:13px;font-weight:400}
 <script>(function () { var m = 'light'; try { m = localStorage.getItem('us-mode') || 'light'; } catch (e) {} if (m === 'dark') document.documentElement.setAttribute('data-mode', 'dark'); })();</script>
 </head>
 <body>
-<header class="nav"><div class="nav-in wrap"><a class="logo" href="./" aria-label="Presetpro Design home"><svg class="pm-mark" viewBox="0 0 560 560" aria-hidden="true" focusable="false"><path fill-rule="evenodd" style="fill:var(--ink)" d="M8 280A272 272 0 1 0 552 280A272 272 0 1 0 8 280Z M151 200 H212 L241 171 Q245 166 251 166 H309 Q315 166 319 171 L348 200 H409 Q422 200 422 213 V358 Q422 371 409 371 H151 Q138 371 138 358 V213 Q138 200 151 200 Z M214 283A66 66 0 1 0 346 283A66 66 0 1 0 214 283Z"/></svg><span class="pm-word"><span>Presetpro</span><span class="nsel"><span>Design</span><span class="nsel-box" aria-hidden="true"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i></span></span></span></a><a class="back" href="./">Back to the site</a></div></header>
+<header class="nav"><div class="nav-in wrap"><a class="logo" href="./" aria-label="Presetpro Design home"><svg class="pm-mark pm-flat" viewBox="-1.5 0 562 562" aria-hidden="true" focusable="false"><defs><clipPath id="cs-pmf-m-n"><path clip-rule="evenodd" d="M-0.7 281A280.2 280.2 0 1 0 559.7 281A280.2 280.2 0 1 0 -0.7 281ZM151 200H212L241 171Q245 166 251 166H309Q315 166 319 171L348 200H409Q422 200 422 213V358Q422 371 409 371H151Q138 371 138 358V213Q138 200 151 200ZM212.1 281.9A66.1 66.1 0 1 0 344.3 281.9A66.1 66.1 0 1 0 212.1 281.9Z"></path></clipPath></defs><g clip-path="url(#cs-pmf-m-n)"><rect x="-2" y="-2" width="566" height="566" fill="currentColor"></rect><path style="fill:var(--mark-2)" d="M163.53 -10H600V580H360.71Z"></path></g></svg><svg class="pm-mark pm-glossy" viewBox="-1.5 0 562 562" aria-hidden="true" focusable="false"><defs><clipPath id="cs-pmg-m-n"><path clip-rule="evenodd" d="M-0.7 281A280.2 280.2 0 1 0 559.7 281A280.2 280.2 0 1 0 -0.7 281ZM151 200H212L241 171Q245 166 251 166H309Q315 166 319 171L348 200H409Q422 200 422 213V358Q422 371 409 371H151Q138 371 138 358V213Q138 200 151 200ZM212.1 281.9A66.1 66.1 0 1 0 344.3 281.9A66.1 66.1 0 1 0 212.1 281.9Z"></path></clipPath><clipPath id="cs-pmg-l-n"><path d="M-10 -10H163.53L360.71 580H-10Z"></path></clipPath><linearGradient id="cs-pmg-g-n" gradientUnits="userSpaceOnUse" x1="159.49" y1="27.8" x2="399.51" y2="534.2"><stop offset="0" stop-color="#b1b4b9"></stop><stop offset="1" stop-color="#626975"></stop></linearGradient></defs><g clip-path="url(#cs-pmg-m-n)"><rect x="-2" y="-2" width="566" height="566" fill="#14191e"></rect><path d="M163.53 -10H600V580H360.71Z" fill="url(#cs-pmg-g-n)"></path><g clip-path="url(#cs-pmg-l-n)" fill="none" stroke="#575d64" stroke-width="2"><path d="M3.3 281A276.2 276.2 0 1 0 555.7 281A276.2 276.2 0 1 0 3.3 281Z"></path><path d="M215.6 281.9A62.6 62.6 0 1 0 340.8 281.9A62.6 62.6 0 1 0 215.6 281.9Z"></path></g><path d="M-0.7 281A280.2 280.2 0 1 0 559.7 281A280.2 280.2 0 1 0 -0.7 281ZM151 200H212L241 171Q245 166 251 166H309Q315 166 319 171L348 200H409Q422 200 422 213V358Q422 371 409 371H151Q138 371 138 358V213Q138 200 151 200ZM212.1 281.9A66.1 66.1 0 1 0 344.3 281.9A66.1 66.1 0 1 0 212.1 281.9Z" fill="none" stroke="#212a31" stroke-width="5.5"></path></g></svg><span class="word">Presetpro <b>Design</b></span></a><a class="back" href="./">Back to the site</a></div></header>
 <main>
 <section class="hello wrap">
 <p class="ok-badge"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="currentColor"/><path d="M6 10.3l2.6 2.6L14 7.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="paid">Payment received</span></p>
@@ -168,7 +169,7 @@ aside li a span{color:var(--ink-3);font-size:13px;font-weight:400}
 </div>
 </section>
 </main>
-<footer class="foot wrap"><div class="foot-in"><span>© 2026 Presetpro INC. A Presetpro Design page.</span><nav aria-label="Footer"><a href="./">Home</a><a href="terms.html">Terms</a><a href="https://www.presetpro.com/privacy/">Privacy</a><a href="mailto:contact@presetpro.com">contact@presetpro.com</a></nav></div></footer>
+<footer class="foot wrap"><div class="foot-in"><span>© 2026 Presetpro Inc.</span><nav aria-label="Footer"><a href="./">Home</a><a href="terms.html">Terms</a><a href="https://www.presetpro.com/privacy/">Privacy</a><a href="mailto:contact@presetpro.com">contact@presetpro.com</a></nav></div></footer>
 <div class="toast" role="status" aria-live="polite" hidden></div>
 <script>
 (() => {
