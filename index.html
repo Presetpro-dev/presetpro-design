@@ -62,7 +62,7 @@ body{margin:0}
 .cs .band.dotted{--under:var(--band);--dots:var(--band-dot);--fade:linear-gradient(to bottom,transparent 0%,#000 55%)}
 .cs .contact.dotted{--under:var(--panel);--fade:linear-gradient(110deg,#000 10%,transparent 62%)}
 /* small text gets clear ground, so a dot never reads as a full stop */
-.cs .lede,.cs .hero-note,.cs .band p,.cs .contact .intro p{background:var(--under,var(--bg));box-shadow:0 0 8px 5px var(--under,var(--bg))}
+.cs .lede,.cs .band p,.cs .contact .intro p{background:var(--under,var(--bg));box-shadow:0 0 8px 5px var(--under,var(--bg))}
 
 /* Nav */
 .cs .nav{position:sticky;top:0;z-index:20;background:var(--nav-bg);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--nav-line)}
@@ -101,7 +101,6 @@ body{margin:0}
 .cs h1 span{white-space:nowrap}
 .cs .lede{margin-top:28px;font-size:clamp(19px,1.55cqi,23px);line-height:1.4;color:var(--ink-2);max-width:31ch;letter-spacing:-.016em}
 .cs .hero-actions{margin-top:38px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
-.cs .hero-note{margin-top:18px;font-size:15px;color:var(--ink-2)}
 
 /* Showcase */
 .cs .show{position:relative;aspect-ratio:16/10;border-radius:24px;overflow:hidden;background:var(--panel);isolation:isolate}
@@ -327,7 +326,7 @@ body{margin:0}
 @media (prefers-reduced-motion: reduce){.cs .dot.on .fill{transform:scaleX(1)}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://design.presetpro.com/#studio","name":"Presetpro Design","url":"https://design.presetpro.com/","description":"Websites, online stores, AI workflows, custom software and 3D for local businesses from Owen Sound to Collingwood, and for agencies. One fixed price.","email":"contact@presetpro.com","parentOrganization":{"@type":"Organization","name":"Presetpro Inc.","url":"https://www.presetpro.com/"},"areaServed":[{"@type":"City","name":"Owen Sound, Ontario"},{"@type":"City","name":"Meaford, Ontario"},{"@type":"City","name":"Thornbury, Ontario"},{"@type":"City","name":"Collingwood, Ontario"}],"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Websites and online stores","description":"A website that works on every phone, and a store that is easy to buy from."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI workflows","description":"Hand the busywork to AI, with a person checking what goes out."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Custom software","description":"Software made for the way you work, when nothing off the shelf fits."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"3D models","description":"Your product, modeled."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Every project gets one fixed price after a free call, based on what you need. Nothing starts until you say yes."}},{"@type":"Question","name":"Is the price really fixed?","acceptedAnswer":{"@type":"Answer","text":"Yes. If you add to the job, we tell you what it costs first, and nothing changes until you say yes."}},{"@type":"Question","name":"Do I own my website?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your website, domain and accounts are set up in your name and stay yours."}},{"@type":"Question","name":"Will you get me to the top of Google?","acceptedAnswer":{"@type":"Answer","text":"No one can honestly promise that. Every site we build is set up properly for Google and Maps, and we never sell rankings."}},{"@type":"Question","name":"Does AI send things without me seeing them?","acceptedAnswer":{"@type":"Answer","text":"Only if you want it to. We set it up so a person checks anything before it reaches a customer, and we start small so you can see it working."}},{"@type":"Question","name":"Do you work with agencies?","acceptedAnswer":{"@type":"Answer","text":"Yes, under your brand. We quote each job or work by the hour, and a confidentiality agreement is fine."}},{"@type":"Question","name":"Where do you work?","acceptedAnswer":{"@type":"Answer","text":"With businesses from Owen Sound to Meaford, Thornbury and Collingwood, and with agencies anywhere."}},{"@type":"Question","name":"What do I need to get started?","acceptedAnswer":{"@type":"Answer","text":"Just the free call. Bring your ideas, a few sites you like and your logo if you have one."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Every project gets one fixed price after we talk, based on what you need. Nothing starts until you say yes."}},{"@type":"Question","name":"Is the price really fixed?","acceptedAnswer":{"@type":"Answer","text":"Yes. If you add to the job, we tell you what it costs first, and nothing changes until you say yes."}},{"@type":"Question","name":"Do I own my website?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your website, domain and accounts are set up in your name and stay yours."}},{"@type":"Question","name":"Will you get me to the top of Google?","acceptedAnswer":{"@type":"Answer","text":"No one can honestly promise that. Every site we build is set up properly for Google and Maps, and we never sell rankings."}},{"@type":"Question","name":"Does AI send things without me seeing them?","acceptedAnswer":{"@type":"Answer","text":"Only if you want it to. We set it up so a person checks anything before it reaches a customer, and we start small so you can see it working."}},{"@type":"Question","name":"Do you work with agencies?","acceptedAnswer":{"@type":"Answer","text":"Yes, under your brand. We quote each job or work by the hour, and a confidentiality agreement is fine."}},{"@type":"Question","name":"Where do you work?","acceptedAnswer":{"@type":"Answer","text":"With businesses from Owen Sound to Meaford, Thornbury and Collingwood, and with agencies anywhere."}},{"@type":"Question","name":"What do I need to get started?","acceptedAnswer":{"@type":"Answer","text":"Just a conversation. Bring your ideas, a few sites you like and your logo if you have one."}}]}</script>
 </head>
 <body>
 <div class="cs" id="top">
@@ -345,7 +344,7 @@ body{margin:0}
           <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 119.8 4a6.6 6.6 0 0010.2 10.2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg>
           <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.2 12a4.2 4.2 0 11-8.4 0 4.2 4.2 0 018.4 0zM12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M5.5 18.5l1.4-1.4M17.1 6.9l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
         </button>
-        <a class="pill" href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Book a free call</a>
+        <a class="pill" href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Let's talk</a>
       </div>
     </div>
   </header>
@@ -356,10 +355,9 @@ body{margin:0}
           <h1 id="csH1"><span>We design it,</span> <span>build it and</span> <span>keep it running.</span></h1>
           <p class="lede">Websites, online stores, AI workflows, custom software and 3D. For local businesses, and for agencies who need more hands. One fixed price before we start.</p>
           <div class="hero-actions">
-            <a class="btn" href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Book a free call</a>
+            <a class="btn" href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Let's talk</a>
             <a class="more" href="#contact">Tell us about your project<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
           </div>
-          <p class="hero-note">The first call is free and takes 30 minutes.</p>
         </div>
         <div data-show>
           <figure class="show">
@@ -545,7 +543,7 @@ body{margin:0}
               <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9.5l3.2 3.2L14 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Your website, domain and accounts stay in your name</span></li>
               <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9.5l3.2 3.2L14 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Help after launch from the same person</span></li>
             </ul>
-            <a class="btn" href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Book a free call</a>
+            <a class="btn" href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Let's talk</a>
           </div>
           <div class="door">
             <h3>For agencies</h3>
@@ -567,7 +565,7 @@ body{margin:0}
           <p>No surprises. You know the plan and the price before any work starts.</p>
         </div>
         <ol class="steps" style="list-style:none;margin:0;padding:0">
-            <li class="step"><span class="num" aria-hidden="true">1</span><h3>A free call</h3><p>Tell us what you need. We ask questions, and say honestly if we're the right fit.</p></li>
+            <li class="step"><span class="num" aria-hidden="true">1</span><h3>A conversation</h3><p>Tell us what you need. We ask questions, and say honestly if we're the right fit.</p></li>
             <li class="step"><span class="num" aria-hidden="true">2</span><h3>One plan, one price</h3><p>You get a one-page plan and one fixed price. Nothing starts until you say yes.</p></li>
             <li class="step"><span class="num" aria-hidden="true">3</span><h3>We build, you see it</h3><p>You see the work as it comes together and give feedback along the way.</p></li>
             <li class="step"><span class="num" aria-hidden="true">4</span><h3>Launch and look after</h3><p>We launch it with you and fix anything for 30 days. Monthly care is there after that if you want it.</p></li>
@@ -588,14 +586,14 @@ body{margin:0}
       <div class="wrap faq">
         <h2 id="csFaq">Questions, answered.</h2>
         <div>
-            <details><summary>How much does it cost?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>Every project gets one fixed price after a free call, based on what you need. Nothing starts until you say yes.</p></details>
+            <details><summary>How much does it cost?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>Every project gets one fixed price after we talk, based on what you need. Nothing starts until you say yes.</p></details>
             <details><summary>Is the price really fixed?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>Yes. If you add to the job, we tell you what it costs first, and nothing changes until you say yes.</p></details>
             <details><summary>Do I own my website?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>Yes. Your website, domain and accounts are set up in your name and stay yours.</p></details>
             <details><summary>Will you get me to the top of Google?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>No one can honestly promise that. Every site we build is set up properly for Google and Maps, and we never sell rankings.</p></details>
             <details><summary>Does AI send things without me seeing them?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>Only if you want it to. We set it up so a person checks anything before it reaches a customer, and we start small so you can see it working.</p></details>
             <details><summary>Do you work with agencies?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>Yes, under your brand. We quote each job or work by the hour, and a confidentiality agreement is fine.</p></details>
             <details><summary>Where do you work?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>With businesses from Owen Sound to Meaford, Thornbury and Collingwood, and with agencies anywhere.</p></details>
-            <details><summary>What do I need to get started?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>Just the free call. Bring your ideas, a few sites you like and your logo if you have one.</p></details>
+            <details><summary>What do I need to get started?<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 3v12M3 9h12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><p>Just a conversation. Bring your ideas, a few sites you like and your logo if you have one.</p></details>
         </div>
       </div>
     </section>
@@ -606,8 +604,8 @@ body{margin:0}
           <p>A few lines is plenty. I read every message myself and write back with next steps.</p>
           <div class="call">
             <h3>Rather talk it through?</h3>
-            <p>Book a free 30-minute call at a time that suits you.</p>
-            <a class="btn" href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Book a free call</a>
+            <p>Pick a time that suits you.</p>
+            <a class="btn" href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Let's talk</a>
             <a class="mail" href="mailto:contact@presetpro.com">contact@presetpro.com</a>
           </div>
         </div>
@@ -677,7 +675,7 @@ body{margin:0}
         </div>
         <div class="foot-col">
           <h3>Get in touch</h3>
-          <a href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Book a free call</a>
+          <a href="https://calendar.app.google/g8PDB5tyFNbHMGoy7" target="_blank" rel="noopener">Let's talk</a>
           <a href="mailto:contact@presetpro.com">contact@presetpro.com</a>
           <a href="terms.html">Terms</a>
           <a href="https://www.presetpro.com/privacy/">Privacy</a>
